@@ -1,0 +1,466 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|e:\\brahmantara\\lks\\desktop\\project\\restosmk\\restosmk\\forms\\clientui\\paymentsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|solutionrelative:restosmk\\forms\\clientui\\paymentsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|e:\\brahmantara\\lks\\desktop\\project\\restosmk\\restosmk\\forms\\clientui\\paymentsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|solutionrelative:restosmk\\forms\\clientui\\paymentsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|e:\\brahmantara\\lks\\desktop\\project\\restosmk\\restosmk\\forms\\clienrtc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|solutionrelative:restosmk\\forms\\clienrtc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|e:\\brahmantara\\lks\\desktop\\project\\restosmk\\restosmk\\forms\\clienrtc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|solutionrelative:restosmk\\forms\\clienrtc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|e:\\brahmantara\\lks\\desktop\\project\\restosmk\\restosmk\\forms\\adminui\\reportc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|solutionrelative:restosmk\\forms\\adminui\\reportc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|e:\\brahmantara\\lks\\desktop\\project\\restosmk\\restosmk\\forms\\adminui\\penggunac.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|solutionrelative:restosmk\\forms\\adminui\\penggunac.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|e:\\brahmantara\\lks\\desktop\\project\\restosmk\\restosmk\\forms\\clientui\\bookingkode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|solutionrelative:restosmk\\forms\\clientui\\bookingkode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|e:\\brahmantara\\lks\\desktop\\project\\restosmk\\restosmk\\forms\\clientui\\bookingkode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|solutionrelative:restosmk\\forms\\clientui\\bookingkode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|e:\\brahmantara\\lks\\desktop\\project\\restosmk\\restosmk\\forms\\clientui\\bookingkode.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|solutionrelative:restosmk\\forms\\clientui\\bookingkode.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|e:\\brahmantara\\lks\\desktop\\project\\restosmk\\restosmk\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|solutionrelative:restosmk\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|e:\\brahmantara\\lks\\desktop\\project\\restosmk\\restosmk\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|solutionrelative:restosmk\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|e:\\brahmantara\\lks\\desktop\\project\\restosmk\\restosmk\\forms\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|solutionrelative:restosmk\\forms\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|e:\\brahmantara\\lks\\desktop\\project\\restosmk\\restosmk\\forms\\adminui\\menuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|solutionrelative:restosmk\\forms\\adminui\\menuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|e:\\brahmantara\\lks\\desktop\\project\\restosmk\\restosmk\\forms\\adminui\\mejac.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|solutionrelative:restosmk\\forms\\adminui\\mejac.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|e:\\brahmantara\\lks\\desktop\\project\\restosmk\\restosmk\\forms\\adminc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|solutionrelative:restosmk\\forms\\adminc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|e:\\brahmantara\\lks\\desktop\\project\\restosmk\\restosmk\\forms\\kasirc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|solutionrelative:restosmk\\forms\\kasirc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|e:\\brahmantara\\lks\\desktop\\project\\restosmk\\restosmk\\forms\\adminc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|solutionrelative:restosmk\\forms\\adminc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|e:\\brahmantara\\lks\\desktop\\project\\restosmk\\restosmk\\forms\\adminui\\menuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|solutionrelative:restosmk\\forms\\adminui\\menuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|e:\\brahmantara\\lks\\desktop\\project\\restosmk\\restosmk\\restosmk.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|solutionrelative:restosmk\\restosmk.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|e:\\brahmantara\\lks\\desktop\\project\\restosmk\\restosmk\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|solutionrelative:restosmk\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|e:\\brahmantara\\lks\\desktop\\project\\restosmk\\restosmk\\forms\\kasirc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|solutionrelative:restosmk\\forms\\kasirc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|e:\\brahmantara\\lks\\desktop\\project\\restosmk\\restosmk\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|solutionrelative:restosmk\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|e:\\brahmantara\\lks\\desktop\\project\\restosmk\\restosmk\\forms\\adminui\\mejac.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|solutionrelative:restosmk\\forms\\adminui\\mejac.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|e:\\brahmantara\\lks\\desktop\\project\\restosmk\\restosmk\\forms\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|solutionrelative:restosmk\\forms\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|e:\\brahmantara\\lks\\desktop\\project\\restosmk\\restosmk\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|solutionrelative:restosmk\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Data\\DataConnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RestoSMK\\Data\\DataConnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|e:\\brahmantara\\lks\\desktop\\project\\restosmk\\restosmk\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4650A5F1-14B8-4655-BA7A-9E15A3F17432}|RestoSMK\\RestoSMK.csproj|solutionrelative:restosmk\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PenggunaC.cs [Design]",
+              "DocumentMoniker": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\AdminUI\\PenggunaC.cs",
+              "RelativeDocumentMoniker": "RestoSMK\\Forms\\AdminUI\\PenggunaC.cs",
+              "ToolTip": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\AdminUI\\PenggunaC.cs [Design]",
+              "RelativeToolTip": "RestoSMK\\Forms\\AdminUI\\PenggunaC.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T10:46:10.143Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ReportC.cs [Design]",
+              "DocumentMoniker": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\AdminUI\\ReportC.cs",
+              "RelativeDocumentMoniker": "RestoSMK\\Forms\\AdminUI\\ReportC.cs",
+              "ToolTip": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\AdminUI\\ReportC.cs [Design]",
+              "RelativeToolTip": "RestoSMK\\Forms\\AdminUI\\ReportC.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T05:15:51.798Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClienrtC.cs [Design]",
+              "DocumentMoniker": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\ClienrtC.cs",
+              "RelativeDocumentMoniker": "RestoSMK\\Forms\\ClienrtC.cs",
+              "ToolTip": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\ClienrtC.cs [Design]",
+              "RelativeToolTip": "RestoSMK\\Forms\\ClienrtC.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T03:16:50.385Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClienrtC.cs",
+              "DocumentMoniker": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\ClienrtC.cs",
+              "RelativeDocumentMoniker": "RestoSMK\\Forms\\ClienrtC.cs",
+              "ToolTip": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\ClienrtC.cs",
+              "RelativeToolTip": "RestoSMK\\Forms\\ClienrtC.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAQwIcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T05:20:19.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PaymentsFOrm.cs [Design]",
+              "DocumentMoniker": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\ClientUI\\PaymentsFOrm.cs",
+              "RelativeDocumentMoniker": "RestoSMK\\Forms\\ClientUI\\PaymentsFOrm.cs",
+              "ToolTip": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\ClientUI\\PaymentsFOrm.cs [Design]",
+              "RelativeToolTip": "RestoSMK\\Forms\\ClientUI\\PaymentsFOrm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T10:29:54.116Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PaymentsFOrm.cs",
+              "DocumentMoniker": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\ClientUI\\PaymentsFOrm.cs",
+              "RelativeDocumentMoniker": "RestoSMK\\Forms\\ClientUI\\PaymentsFOrm.cs",
+              "ToolTip": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\ClientUI\\PaymentsFOrm.cs",
+              "RelativeToolTip": "RestoSMK\\Forms\\ClientUI\\PaymentsFOrm.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAswD8AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T10:45:46.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BookingKode.cs",
+              "DocumentMoniker": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\ClientUI\\BookingKode.cs",
+              "RelativeDocumentMoniker": "RestoSMK\\Forms\\ClientUI\\BookingKode.cs",
+              "ToolTip": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\ClientUI\\BookingKode.cs",
+              "RelativeToolTip": "RestoSMK\\Forms\\ClientUI\\BookingKode.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T12:13:32.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BookingKode.cs [Design]",
+              "DocumentMoniker": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\ClientUI\\BookingKode.cs",
+              "RelativeDocumentMoniker": "RestoSMK\\Forms\\ClientUI\\BookingKode.cs",
+              "ToolTip": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\ClientUI\\BookingKode.cs [Design]",
+              "RelativeToolTip": "RestoSMK\\Forms\\ClientUI\\BookingKode.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T12:09:39.983Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BookingKode.Designer.cs",
+              "DocumentMoniker": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\ClientUI\\BookingKode.Designer.cs",
+              "RelativeDocumentMoniker": "RestoSMK\\Forms\\ClientUI\\BookingKode.Designer.cs",
+              "ToolTip": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\ClientUI\\BookingKode.Designer.cs",
+              "RelativeToolTip": "RestoSMK\\Forms\\ClientUI\\BookingKode.Designer.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowD8AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T12:24:49.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "RestoSMK\\Forms\\LoginForm.cs",
+              "ToolTip": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\LoginForm.cs [Design]",
+              "RelativeToolTip": "RestoSMK\\Forms\\LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T03:08:36.576Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\MainForm.cs",
+              "RelativeDocumentMoniker": "RestoSMK\\Forms\\MainForm.cs",
+              "ToolTip": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\MainForm.cs [Design]",
+              "RelativeToolTip": "RestoSMK\\Forms\\MainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T03:08:41.039Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RegisterForm.cs [Design]",
+              "DocumentMoniker": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\RegisterForm.cs",
+              "RelativeDocumentMoniker": "RestoSMK\\Forms\\RegisterForm.cs",
+              "ToolTip": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\RegisterForm.cs [Design]",
+              "RelativeToolTip": "RestoSMK\\Forms\\RegisterForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T03:19:03.849Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MenuC.cs [Design]",
+              "DocumentMoniker": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\AdminUI\\MenuC.cs",
+              "RelativeDocumentMoniker": "RestoSMK\\Forms\\AdminUI\\MenuC.cs",
+              "ToolTip": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\AdminUI\\MenuC.cs [Design]",
+              "RelativeToolTip": "RestoSMK\\Forms\\AdminUI\\MenuC.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T07:51:51.158Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MejaC.cs [Design]",
+              "DocumentMoniker": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\AdminUI\\MejaC.cs",
+              "RelativeDocumentMoniker": "RestoSMK\\Forms\\AdminUI\\MejaC.cs",
+              "ToolTip": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\AdminUI\\MejaC.cs [Design]",
+              "RelativeToolTip": "RestoSMK\\Forms\\AdminUI\\MejaC.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T08:00:07.315Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AdminC.cs [Design]",
+              "DocumentMoniker": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\AdminC.cs",
+              "RelativeDocumentMoniker": "RestoSMK\\Forms\\AdminC.cs",
+              "ToolTip": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\AdminC.cs [Design]",
+              "RelativeToolTip": "RestoSMK\\Forms\\AdminC.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T03:16:30.135Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "KasirC.cs [Design]",
+              "DocumentMoniker": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\KasirC.cs",
+              "RelativeDocumentMoniker": "RestoSMK\\Forms\\KasirC.cs",
+              "ToolTip": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\KasirC.cs [Design]",
+              "RelativeToolTip": "RestoSMK\\Forms\\KasirC.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T03:16:43.943Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AdminC.cs",
+              "DocumentMoniker": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\AdminC.cs",
+              "RelativeDocumentMoniker": "RestoSMK\\Forms\\AdminC.cs",
+              "ToolTip": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\AdminC.cs",
+              "RelativeToolTip": "RestoSMK\\Forms\\AdminC.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAswEMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T04:04:34.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MenuC.cs",
+              "DocumentMoniker": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\AdminUI\\MenuC.cs",
+              "RelativeDocumentMoniker": "RestoSMK\\Forms\\AdminUI\\MenuC.cs",
+              "ToolTip": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\AdminUI\\MenuC.cs",
+              "RelativeToolTip": "RestoSMK\\Forms\\AdminUI\\MenuC.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAYwGMAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T07:49:42.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RestoSMK",
+              "DocumentMoniker": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\RestoSMK.csproj",
+              "RelativeDocumentMoniker": "RestoSMK\\RestoSMK.csproj",
+              "ToolTip": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\RestoSMK.csproj",
+              "RelativeToolTip": "RestoSMK\\RestoSMK.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-05T03:02:14.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "MejaC.Designer.cs",
+              "DocumentMoniker": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\AdminUI\\MejaC.Designer.cs",
+              "RelativeDocumentMoniker": "RestoSMK\\Forms\\AdminUI\\MejaC.Designer.cs",
+              "ToolTip": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\AdminUI\\MejaC.Designer.cs",
+              "RelativeToolTip": "RestoSMK\\Forms\\AdminUI\\MejaC.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T05:15:54.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Program.cs",
+              "RelativeDocumentMoniker": "RestoSMK\\Program.cs",
+              "ToolTip": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Program.cs",
+              "RelativeToolTip": "RestoSMK\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T05:22:07.79Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "KasirC.cs",
+              "DocumentMoniker": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\KasirC.cs",
+              "RelativeDocumentMoniker": "RestoSMK\\Forms\\KasirC.cs",
+              "ToolTip": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\KasirC.cs",
+              "RelativeToolTip": "RestoSMK\\Forms\\KasirC.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T05:21:21.167Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\MainForm.cs",
+              "RelativeDocumentMoniker": "RestoSMK\\Forms\\MainForm.cs",
+              "ToolTip": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\MainForm.cs",
+              "RelativeToolTip": "RestoSMK\\Forms\\MainForm.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAlwDYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T03:34:15.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "RegisterForm.cs",
+              "DocumentMoniker": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\RegisterForm.cs",
+              "RelativeDocumentMoniker": "RestoSMK\\Forms\\RegisterForm.cs",
+              "ToolTip": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\RegisterForm.cs",
+              "RelativeToolTip": "RestoSMK\\Forms\\RegisterForm.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAlwEQAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T03:26:35.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "RestoSMK\\Forms\\LoginForm.cs",
+              "ToolTip": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Forms\\LoginForm.cs",
+              "RelativeToolTip": "RestoSMK\\Forms\\LoginForm.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAvwCgAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T03:19:08.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DataConnection.cs",
+              "DocumentMoniker": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Data\\DataConnection.cs",
+              "RelativeDocumentMoniker": "RestoSMK\\Data\\DataConnection.cs",
+              "ToolTip": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Data\\DataConnection.cs",
+              "RelativeToolTip": "RestoSMK\\Data\\DataConnection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T03:04:42.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Form1.cs",
+              "RelativeDocumentMoniker": "RestoSMK\\Form1.cs",
+              "ToolTip": "E:\\Brahmantara\\LKS\\Desktop\\Project\\RestoSMK\\RestoSMK\\Form1.cs [Design]",
+              "RelativeToolTip": "RestoSMK\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T02:58:57.807Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

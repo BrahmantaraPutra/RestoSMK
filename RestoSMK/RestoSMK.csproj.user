@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\AdminC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Forms\AdminUI\MejaC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Forms\AdminUI\MenuC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Forms\AdminUI\PenggunaC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Forms\AdminUI\ReportC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Forms\ClienrtC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Forms\ClientUI\BookingKode.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\ClientUI\PaymentsFOrm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\KasirC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Forms\LoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\RegisterForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
